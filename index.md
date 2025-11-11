@@ -7,7 +7,7 @@ The most interesting topic covered in my domain this quarter was learning about 
 
 **Describe a potential investigation you would like to pursue for your Quarter 2 Project.**
 
-One potential investigation I would like to pursue would be how stable female and male mice are within each of their light phases. I would analyze how turning the lights on and off disrupts their activity levels and temperature levels, and if one group has a more unified response to light changes. The result of this investigation would be a paper that shows results using statistical testing.
+One potential investigation I would like to pursue would be how stable female and male mice are within each of their light phases. I would analyze how turning the lights on and off disrupts their activity levels and temperature levels, and if one group has a more unified response to light changes. The result of this investigation would be a paper that shows results using EDA, statistical testing, and positive/negative controls.
 
 **What is a potential change you’d make to the approach taken in your current Quarter 1 Project?**
 
